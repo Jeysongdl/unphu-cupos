@@ -1,0 +1,11 @@
+# Carpetas de compilación de .NET
+bin/
+obj/
+
+# Base de datos SQLite local (para no sobreescribir datos entre programadores)
+*.db
+*.db-shm
+*.db-wal
+
+# Configuraciones locales
+appsettings.Development.json

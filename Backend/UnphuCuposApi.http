@@ -1,0 +1,6 @@
+@UnphuCuposApi_HostAddress = http://localhost:5051
+
+GET {{UnphuCuposApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
